@@ -1,0 +1,42 @@
+{
+  "dataset": "Iranian Churn (UCI Machine Learning Repository)",
+  "dataset_url": "https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset",
+  "target": "churn",
+  "features": [
+    "call_failure",
+    "complains",
+    "subscription_length",
+    "charge_amount",
+    "seconds_of_use",
+    "frequency_of_use",
+    "frequency_of_sms",
+    "distinct_called_numbers",
+    "age_group",
+    "tariff_plan",
+    "status",
+    "age",
+    "customer_value"
+  ],
+  "rows": 3150,
+  "train_rows": 2520,
+  "test_rows": 630,
+  "class_distribution": {
+    "0": 2655,
+    "1": 495
+  },
+  "baseline_metrics": {
+    "accuracy": 0.8428571428571429,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "model_metrics": {
+    "accuracy": 0.9587301587301588,
+    "precision": 0.8173913043478261,
+    "recall": 0.9494949494949495,
+    "f1": 0.8785046728971962,
+    "roc_auc": 0.9864749186783085
+  },
+  "random_state": 42,
+  "test_size": 0.2
+}
